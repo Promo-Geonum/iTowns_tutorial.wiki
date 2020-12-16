@@ -10,6 +10,7 @@ Nous constatons alors que le serveur fonctionne correctement. Mais pour être pl
 On doit alors dans les normes obtenir une application montrant la carte du globe qui se trouve être notre fichier index.html présent dans notre répertoire source (voir image 2 et 3).
 
 <div align=center><img width="200" alt="img2" src="https://github.com/Promo-Geonum/iTowns_tutorial/commit/0c0bc706af1af4650ab88531c44fec9d98f2b2f1#r45176318"</div>
+
 <div align=center><img width="200" alt="img3" src="https://github.com/Promo-Geonum/iTowns_tutorial/commit/0c0bc706af1af4650ab88531c44fec9d98f2b2f1#r45176333"</div>
 
 À présent nous pouvons créer notre première application en utilisant iTowns.
