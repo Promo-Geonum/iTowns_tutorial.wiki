@@ -12,7 +12,9 @@ Un framework web est une inrastructure de développement, aussi appelé socle d'
 [iTowns](http://www.itowns-project.org/) est développé grâce au partenariat entre l'IGN et Oslandia. Il est gratuit, peut être utilisé librement, et propose même un bon nombre d'[exemples](http://www.itowns-project.org/itowns/examples/index.html), de tutoriels et de documentations pour pousser au maximum sa maîtrise de l'outil et du code.
 Les exemples proposés vous motive à poursuivre ce tuto ? Commençons.
 
-## Première étape : Installer iTowns 👍 
+## Première étape : installation de NodeJS et de iTowns 👍 
+
+Pour afficher notre représentation en 3D, 
 
 ###
 
@@ -22,4 +24,4 @@ Nous commençons donc par lancer le terminal de commande de windows :
 1. soit dans la **barre de recherche** 
 2. soit en utilisant **windows + R**, et en écrivant **cmd** pour commande dans la fenêtre.
 
-sauveeeeeeeer
+blablabla
