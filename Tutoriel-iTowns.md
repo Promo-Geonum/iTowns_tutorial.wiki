@@ -66,7 +66,12 @@ Si vous avez des messages d'erreurs de type **ERRO**, il peut y avoir plusieurs 
 1. Vous avez nommé un de vos répertoire sensiblement comme celui du framework, ce qu'il vaut mieux éviter dans l'absolue.
 2. Vous avez un conflit de droit d'écriture sur votre disque dur. Windows protège en effet un maximum l'écriture et l'installation de fichier sur le disque dur où il est lui même installé pour éviter qu'il soit corrompue par un programme externe. 
 
-Pour ce dernier point, il faut que vous donniez le droit à votre programme de réaliser cette installation. Veiller premièrement à ce que votre session soit administrateur. Windows connait les répertoires alloué à l'écriture par des programmes externes, il faut donc appliquer cette méthode  
+Pour ce dernier point, il faut que vous donniez le droit à votre programme de réaliser cette installation. Veiller premièrement à ce que votre session soit administrateur. 
+Ensuite sachez que Windows connait les répertoires pouvant être modifié par des programmes externes, il faut donc appliquer cette [méthode](https://youtu.be/M2BWTJXDJXY) pour donner ce droit de modification et d'écriture à vos programme. 
+
+Enfin, si vous possédez un second disque dur sur votre ordinateur, celui-ci est normalement exempté de restriction de droits, et il suffira de déplacer votre répertoire dessus pour installer le framework d'iTowns.
+
+
 
      
 
