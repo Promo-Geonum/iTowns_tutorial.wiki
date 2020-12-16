@@ -14,7 +14,7 @@ On doit alors dans les normes obtenir une application montrant la carte du globe
 <div align=center><img width="600" alt="img2" src="https://user-images.githubusercontent.com/58255930/102371844-e9931a00-3fbe-11eb-9ccc-10459e148302.PNG"</div>
 
 
-<div align=center><img width="600" alt="img3" src="https://user-images.githubusercontent.com/58255930/102371892-f6b00900-3fbe-11eb-9b58-13b708af273a.PNG </div>
+<div align=center><img width="600" alt="img3" src="https://user-images.githubusercontent.com/58255930/102371892-f6b00900-3fbe-11eb-9b58-13b708af273a.PNG"</div>
 
 
 
