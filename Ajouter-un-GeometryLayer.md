@@ -37,7 +37,7 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
 
 
 
-Si nous examinons console.log(properties);ce que nous avons dans l' propertiesobjet, nous obtiendrons beaucoup de résultats. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. En regardant de plus près une sortie, voici ce que nous pouvons obtenir:
+Si nous examinons `console.log(properties);` ce que nous avons dans l' propertiesobjet, nous obtiendrons beaucoup de résultats. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. En regardant de plus près une sortie, voici ce que nous pouvons obtenir:
 
 
 `geometry_name: "the_geom"
@@ -53,7 +53,7 @@ z_min: 83.7`
 
 
 
-En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la z_minpropriété:
+En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la `z_min` propriété:
 
 
 `function setAltitude(properties) {
@@ -64,7 +64,7 @@ En lisant la documentation de la base de données que nous interrogeons ( sectio
 
 
 
-Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le z_minne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment:
+Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `z_min` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment:
 
 
 
