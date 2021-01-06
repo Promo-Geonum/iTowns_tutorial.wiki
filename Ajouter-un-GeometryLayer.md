@@ -4,7 +4,7 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
 
 
 
-`function setAltitude(properties) {
+         `  function setAltitude(properties) {
                 console.log(properties);
                 return -properties.hauteur;
             }
