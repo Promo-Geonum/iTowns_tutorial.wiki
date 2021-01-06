@@ -53,18 +53,18 @@ z_min: 83.7`
 
 
 
-En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la `z_min` propriété:
+En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la `hauteur` propriété:
 
 
 `function setAltitude(properties) {
-    return properties.z_min;
+    return properties.hauteur;
 }`
 
 
 
 
 
-Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `z_min` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment:
+Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment:
 
 
 
