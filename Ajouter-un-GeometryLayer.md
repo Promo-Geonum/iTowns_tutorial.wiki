@@ -4,7 +4,7 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
 
 
 
- function setAltitude(properties) {
+` function setAltitude(properties) {
                 return -properties.hauteur;
             }
 
@@ -30,7 +30,7 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
                     extrude: setExtrusion,
                     color: setColor
                 }),
-                zoom: { min: 14 },
+                zoom: { min: 14 },`
 
 
 
@@ -39,14 +39,14 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
 Si nous examinons console.log(properties);ce que nous avons dans l' propertiesobjet, nous obtiendrons beaucoup de résultats. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. En regardant de plus près une sortie, voici ce que nous pouvons obtenir:
 
 
-geometry_name: "the_geom"
+`geometry_name: "the_geom"
 hauteur: 9
 id: "bati_indifferencie.19138409"
 origin_bat: "Cadastre"
 prec_alti: 5
 prec_plani: 2.5
 z_max: 83.7
-z_min: 83.7
+z_min: 83.7`
 
 
 
@@ -55,9 +55,9 @@ z_min: 83.7
 En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la z_minpropriété:
 
 
-function setAltitude(properties) {
+`function setAltitude(properties) {
     return properties.z_min;
-}
+}`
 
 
 
@@ -67,9 +67,12 @@ Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vou
 
 
 
-function setAltitude(properties) {
+`function setAltitude(properties) {
     return properties.z_min - properties.hauteur;
-}
+}`
+
+
+
 
 
 
