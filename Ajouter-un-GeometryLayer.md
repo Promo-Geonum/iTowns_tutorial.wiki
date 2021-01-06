@@ -1,6 +1,6 @@
 ## Placer les données sur le terrain
 
-Pour réaliser le positionnement par rapport à la couche d'élévation, nous devrons ajouter un paramètre à la convertpropriété:, altitudeune méthode qui nous aidera.
+Pour réaliser le positionnement par rapport à la couche d'élévation, nous devrons ajouter un paramètre à la `convert` propriété:, `altitude` une méthode qui nous aidera.
 
 
 
