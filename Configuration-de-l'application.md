@@ -32,7 +32,7 @@ Ces éléments du `<body></body>` doivent être conservés. Pour le reste du con
 
 ### Création de notre application de visualisation de données 3D
 
-Une fois le code HTML aménagé, il est désormais temps de commencer la rédaction du code Javascript pour afficher nos données et configurer la data vizualisation. 
+Une fois le code HTML aménagé, il est désormais temps de commencer la rédaction du code Javascript pour afficher nos données et configurer la data vizualisation, sous la dernière balise `<script>`. 
 
 * Définition de la visualisation du globe 
 
