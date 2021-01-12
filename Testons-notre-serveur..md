@@ -1,14 +1,14 @@
 ## Testons notre serveur.
 
-Après avoir installé NodeJs et iTowns, On peut maintenant tester notre serveur pour vérifier s’il fonctionne correctement.
-Pour cela, on va d’abord lancer ce dernier en exécutant cette ligne code `npm start` dans notre répertoire source exactement comme le procédé pour l’installation.
+Après avoir installé NodeJs et iTowns, nous pouvons maintenant tester notre serveur pour vérifier s’il fonctionne correctement.
+Pour cela, nous allons d’abord lancer ce dernier en exécutant cette ligne code `npm start` dans notre répertoire source exactement comme le procédé pour l’installation.
 Après avoir exécuté ce code on obtient alors ce résultat .
 
 <div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG"></div>
 
                      [Image](https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG)
-On constate alors que le serveur fonctionne correctement. Mais pour être plus sûr on va copier l’adresse qui se trouve être [lien vers le serveur](http://localhost:8081/) dans notre cas et le coller dans notre navigateur web.
-On doit alors donc normalement obtenir une application montrant la carte du globe qui se trouve être notre fichier index.html présent dans notre répertoire source (voir image 2 et 3).
+Nous constatons alors que le serveur fonctionne correctement. Mais pour être plus sûr on va copier l’adresse qui se trouve être [lien vers le serveur](http://localhost:8081/) dans notre cas et le coller dans notre navigateur web.
+Nous obtenons donc une application montrant la carte du globe qui se trouve être notre fichier index.html présent dans notre répertoire source (voir image 2 et 3).
 
 <div align=center><img width="600" alt="img2" src="https://user-images.githubusercontent.com/58255930/102371844-e9931a00-3fbe-11eb-9ccc-10459e148302.PNG"</div>
 
@@ -17,7 +17,7 @@ On doit alors donc normalement obtenir une application montrant la carte du glob
 
 
 
-À présent on peut créer notre première application en utilisant iTowns.
+À présent nous pouvons créer notre première application en utilisant iTowns.
 
 
 ## Création d’une application avec iTowns
