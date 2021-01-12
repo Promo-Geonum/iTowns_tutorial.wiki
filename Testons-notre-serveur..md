@@ -4,11 +4,11 @@ Après avoir installé NodeJs et iTowns, On peut maintenant tester notre serveur
 Pour cela, on va d’abord lancer ce dernier en exécutant cette ligne code `npm start` dans notre répertoire source exactement comme le procédé pour l’installation.
 Après avoir exécuté ce code on obtient alors ce résultat .
 
-<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG"</div>
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG"></div>
 
                      [Image](https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG)
 On constate alors que le serveur fonctionne correctement. Mais pour être plus sûr on va copier l’adresse qui se trouve être [lien vers le serveur](http://localhost:8081/)dans notre cas et le coller dans notre navigateur web.
-On doit alors obtenir une application montrant la carte du globe qui se trouve être notre fichier index.html présent dans notre répertoire source (voir image 2 et 3).
+On doit alors dans les normes obtenir une application montrant la carte du globe qui se trouve être notre fichier index.html présent dans notre répertoire source (voir image 2 et 3).
 
 <div align=center><img width="600" alt="img2" src="https://user-images.githubusercontent.com/58255930/102371844-e9931a00-3fbe-11eb-9ccc-10459e148302.PNG"</div>
 
