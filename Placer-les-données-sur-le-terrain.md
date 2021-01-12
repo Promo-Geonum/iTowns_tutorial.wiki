@@ -1,8 +1,6 @@
 
 
-Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre à la `convert` propriété:, `altitude` une méthode qui nous aidera.
-
-
+Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre `altitude` à la `convert` propriété afin d’obtenir cette convention. 
 '
 function setAltitude(properties){
     console.log(properties);
@@ -29,9 +27,14 @@ view.addLayer(geometryLayer);"
 ![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
 
 
+Si nous examinons ce code dans la console en utilisant `console.log(properties); `. Nous constatons alors dans les ‘properties’ que les données sont constituées de multiples buildings. 
+Voici un exemple extrait de la console : s. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. 
 
-Si nous examinons `console.log(properties);` ce que nous avons dans l' propertiesobjet, nous obtiendrons beaucoup de résultats. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. En regardant de plus près une sortie, voici ce que nous pouvons obtenir:
 
+![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
+
+
+Si on fait un zoom sur cette partie du code nous obtenons les informations ci-dessous, extraient dans la console.
 
 `geometry_name: "the_geom"
 hauteur: 9
@@ -65,9 +68,6 @@ Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vou
     return properties.z_min - properties.hauteur;
 }`
 
-
-
-
-
-
 Mais maintenant, nous ne pouvons plus voir complètement nos bâtiments. Que pouvons-nous faire à ce sujet ? Donnons-leur du volume!
+
+![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
