@@ -31,7 +31,7 @@ Si nous examinons ce code dans la console en utilisant `console.log(properties);
 Voici un exemple extrait de la console : s. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. 
 
 
-![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
+![](https://user-images.githubusercontent.com/58255930/104380456-513f7500-552b-11eb-8b28-06db37ae5007.jpeg)
 
 
 Si on fait un zoom sur cette partie du code nous obtenons les informations ci-dessous, extraient dans la console.
