@@ -1,10 +1,10 @@
 # Création de l'application 
 
-Maintenant que l'on possède notre framework et notre serveur locale actif, que l'on peut visualiser le globe terrestre en guise d'exemple, il est désormais possible de débuter la création de notre application de visualisation de données 3D pour la ville de Lyon. 
+Maintenant que nous possédons notre framework, notre serveur locale actif et que nous pouvons visualiser le globe terrestre en guise d'exemple, il est désormais possible de débuter la création de notre application de visualisation de données 3D pour la ville de Lyon. 
 
 ## Lancement de la phase de développement : le code !
 
-On va donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que l'on va réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
+Nous allons donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que l'on va réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
 
 ### Création de la page web
 
@@ -12,7 +12,7 @@ Le HTML est un langage central pour la création de site web et permet de config
 
 A noter que le langage HTML ne permet que d'organiser la page web. Pour les aspects esthétiques, il faut utiliser le langage CSS, et de la même manière pour les fonctions applicatives de la page web, JavaScript est le langage le plus utilisé.
 
-On va donc travailler sur notre **index.html** à l'aide de notre éditeur de texte (VScode ou sublimtext recommandé). Initialement, le code se compose de différentes parties appelées balises, où se situent les fonctions de la formation de la page web : 
+Nous allons donc travailler sur notre **index.html** à l'aide de notre éditeur de texte (VScode ou sublimtext recommandé). Initialement, le code se compose de différentes parties appelées balises, où se situent les fonctions de la formation de la page web : 
 * `<title>Titre</title>` contient le titre de la page web, situé sur l'onglet de votre navigateur. 
 * `<style></style>` contient le style de la page web et de ses composants, est écrit au langage CSS. 
 * ` <link rel="stylesheet" type="text/css" href="examples/css/example.css">` Liens vers le code CSS du framework itowns-master permettant au HTML d'utiliser les configurations esthétiques d'itowns pour la carte. 
