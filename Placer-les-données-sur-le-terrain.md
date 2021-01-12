@@ -1,9 +1,9 @@
-## Placer les données sur le terrain
+
 
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre à la `convert` propriété:, `altitude` une méthode qui nous aidera.
 
 
-`function setAltitude(properties) {
+"function setAltitude(properties) {
     console.log(properties);
 }
 
@@ -22,7 +22,7 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
     zoom: { min: 14 },
 });
 
-view.addLayer(geometryLayer);`
+view.addLayer(geometryLayer);"
 
 ![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
 
