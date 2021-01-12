@@ -3,8 +3,7 @@
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre à la `convert` propriété:, `altitude` une méthode qui nous aidera.
 
 
-'function setAltitude(properties){
-    console.log(properties);}
+'function setAltitude(properties){console.log(properties);}
 var geometrySource = new itowns.WFSSource({
     url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
     typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
