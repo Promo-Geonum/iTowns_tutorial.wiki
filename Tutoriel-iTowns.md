@@ -1,6 +1,6 @@
 # Géo-informatique et représentation 3D
 
-L'idée de ce wiki est de partager les notions que l'on a acquises lors d'un TD avec notre professeur émérite M.Gesquières, à propos de la **représentation de données spatiales en 3D**. On vous propose donc un petit tutoriel pour réussir (on l'espère) à représenter des données spatiales en trois dimensions grâce à l'outil **iTowns**.
+L'idée de ce wiki est de partager les notions que l'on a acquises lors d'un TD avec notre professeur émérite Gilles Gesquières, à propos de la **représentation de données spatiales en 3D**. On vous propose donc un petit tutoriel pour réussir (on l'espère) à représenter des données spatiales en trois dimensions grâce à l'outil **iTowns**.
 
 ## iTowns : C'est quoi ? 
 
@@ -9,7 +9,7 @@ Un framework web est une infrastructure de développement, aussi appelé socle d
 > Si vous ne voyez pas trop de quoi il est question, il suffit de tester par vous-même pour voir le résultat et la qualité de cet outil, et le tutoriel que l'on vous propose en plus des ressources complémentaires vous facilitera la tâche, même aux grands débutants. 
 
 
-[iTowns](http://www.itowns-project.org/) est développé grâce au partenariat entre l'IGN et Oslandia. Il est gratuit, peut être utilisé librement, et propose même un bon nombre d'[exemples](http://www.itowns-project.org/itowns/examples/index.html), de tutoriels et de documentation pour pousser au maximum sa maîtrise de l'outil et du code.
+[iTowns](http://www.itowns-project.org/) est développé grâce au partenariat entre l'IGN et Oslandia. Il est gratuit, peut être utilisé librement, et propose même un bon nombre d'[exemples](http://www.itowns-project.org/itowns/examples/index.html), de tutoriels et de documentation pour pousser au maximum l'utilisateur à maîtrise l'outil et le code.
 Les exemples proposés vous motive à poursuivre ce tuto ? Commençons.
 
 ## Première étape : installation de NodeJS et de iTowns 👍 
@@ -17,7 +17,7 @@ Les exemples proposés vous motive à poursuivre ce tuto ? Commençons.
 ### Serveur personnel à défaut de barmaid : NodeJS
 
 Pour afficher notre représentation en 3D, on a besoin d'un serveur pour afficher notre petite application web que l'on crée. 
-Or, les serveurs sur internet sont majoritairement payant, il faut payer l'hébergement de son application. 
+Or, les serveurs sur internet sont majoritairement payant, et oui, il faut payer l'hébergement de son application... 
 Une alternative est donc de créer un serveur sur son propre ordinateur. Il sera privé, donc seul votre PC pourra visualiser l'application, mais au moins l'application fonctionnera et pourra être visualisée.
  
 Pour transformer notre ordi en petit serveur on utilise [NodeJS](https://nodejs.org/en/download/), et il faut donc que vous l'installiez.
@@ -25,16 +25,16 @@ Pour transformer notre ordi en petit serveur on utilise [NodeJS](https://nodejs.
 ### Framework d'iTowns 
 
 Une fois NodeJS installé sur votre machine, il s'agit de récupérer le framework d'iTowns sur son [Git-Hub](https://github.com/iTowns/itowns).
-Il vous suffit de cliquer sur le cadre code en vert et de télécharger le zip. 
+Il vous suffit de cliquer sur le cadre code en vert et de télécharger le fichier zip. 
 
 Vous pouvez dézipper le fichier où vous voulez.
-Mais on vous conseille de coller ce fichier dans un répertoire proche de la racine du disque dur, avec donc le moins de répertoire intérmédiaire. Par exemple comme ceci : 
+Mais on vous conseille de copier ce fichier dans un répertoire proche de la racine du disque dur, avec donc le moins de répertoires intermédiaires. Par exemple comme ceci : 
 
     C:\3DMap\itowns-master
 
 ### installation du framework 
 
-L'installation de iTowns va se dérouler dans le terminal de commande de votre OS. on utilise windows, mais il suffira d'adapter les commandes pour Linux ou Mac si vous utilisez un de ces systèmes d'exploitation. 
+L'installation de iTowns va se dérouler dans le terminal de commande de votre OS. On utilise windows, mais il suffira d'adapter les commandes pour Linux ou Mac si vous utilisez un de ces systèmes d'exploitation. 
 
 On commence donc par lancer le terminal de commande de windows :
 1. soit dans la **barre de recherche** 
@@ -44,7 +44,7 @@ La fenêtre du terminal apparaît.
 
 Le terminal a un fonctionnement qu'il faut bien appréhender pour réussir sans accros son installation. 
 Il faut en effet indiquer à votre terminal où doit être appliqué ce que vous lui demandé, comme lorsque l'on programme un gps pour se déplacer. 
-Par défaut le terminal vous propose de travailler sur le répertoire dédié à vos informations utilisateurs, bien loin de l'endroit ou vous avez collé votre framework. 
+Par défaut le terminal vous propose de travailler sur le répertoire dédié à vos informations utilisateurs, bien loin de l'endroit où vous avez collé votre framework. 
 
 La commande **cd** vous permet de naviguer au sein de votre disque dur pour accéder directement au répertoire avec lequel vous souhaitez travailler. Par exemple en tapant : 
 
@@ -56,7 +56,7 @@ Si vous travaillez sur un autre disque dur, il suffit de taper ceci pour vous d�
 
 Le terminal vous affiche en début de ligne le répertoire cible et il se modifie après chacune des commandes présentées. 
 
-Il s'agit donc désormais de travailler sur le répertoire contenant notre framework. On va lancer l'installation de celui-ci via la fonction npm : 
+Il s'agit désormais de travailler sur le répertoire contenant notre framework. On va lancer l'installation de celui-ci via la fonction npm : 
 
     npm install
 
