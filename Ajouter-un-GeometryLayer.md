@@ -3,8 +3,7 @@
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous devrons ajouter un paramètre à la `convert` propriété:, `altitude` une méthode qui nous aidera.
 
 
-
-   `function setAltitude(properties) {
+`function setAltitude(properties) {
     console.log(properties);
 }
 
