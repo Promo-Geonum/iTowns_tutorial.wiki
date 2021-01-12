@@ -1,6 +1,6 @@
 # Géo-informatique et représentation 3D
 
-L'idée de ce wiki est de partager les notions que l'on a acquises lors d'un TD avec notre professeur émérite Gilles Gesquières, à propos de la **représentation de données spatiales en 3D**. On vous propose donc un petit tutoriel pour réussir (on l'espère) à représenter des données spatiales en trois dimensions grâce à l'outil **iTowns**.
+L'idée de ce wiki est de partager les notions que nous avons acquises lors d'un TD avec notre professeur émérite Gilles Gesquières, à propos de la **représentation de données spatiales en 3D**. nous vous proposons donc un petit tutoriel pour réussir (on l'espère) à représenter des données spatiales en trois dimensions grâce à l'outil **iTowns**.
 
 ## iTowns : C'est quoi ? 
 
@@ -16,7 +16,7 @@ Les exemples proposés vous motive à poursuivre ce tuto ? Commençons.
 
 ### Serveur personnel à défaut de barmaid : NodeJS
 
-Pour afficher notre représentation en 3D, on a besoin d'un serveur pour afficher notre petite application web que l'on crée. 
+Pour afficher notre représentation en 3D, nous avons besoin d'un serveur pour afficher notre petite application web que nous avons créée. 
 Or, les serveurs sur internet sont majoritairement payant, et oui, il faut payer l'hébergement de son application... 
 Une alternative est donc de créer un serveur sur son propre ordinateur. Il sera privé, donc seul votre PC pourra visualiser l'application, mais au moins l'application fonctionnera et pourra être visualisée.
  
@@ -28,7 +28,7 @@ Une fois NodeJS installé sur votre machine, il s'agit de récupérer le framewo
 Il vous suffit de cliquer sur le cadre code en vert et de télécharger le fichier zip. 
 
 Vous pouvez dézipper le fichier où vous voulez.
-Mais on vous conseille de copier ce fichier dans un répertoire proche de la racine du disque dur, avec donc le moins de répertoires intermédiaires. Par exemple comme ceci : 
+Mais nous vous conseillons de copier ce fichier dans un répertoire proche de la racine du disque dur, avec donc le moins de répertoires intermédiaires. Par exemple comme ceci : 
 
     C:\3DMap\itowns-master
 
@@ -36,14 +36,14 @@ Mais on vous conseille de copier ce fichier dans un répertoire proche de la rac
 
 L'installation de iTowns va se dérouler dans le terminal de commande de votre OS. On utilise windows, mais il suffira d'adapter les commandes pour Linux ou Mac si vous utilisez un de ces systèmes d'exploitation. 
 
-On commence donc par lancer le terminal de commande de windows :
+Nous commençons donc par lancer le terminal de commande de windows :
 1. soit dans la **barre de recherche** 
 2. soit en utilisant **windows + R**, et en écrivant **cmd** pour commande dans la fenêtre.
 
 La fenêtre du terminal apparaît. 
 
 Le terminal a un fonctionnement qu'il faut bien appréhender pour réussir sans accros son installation. 
-Il faut en effet indiquer à votre terminal où doit être appliqué ce que vous lui demandé, comme lorsque l'on programme un gps pour se déplacer. 
+Il faut en effet indiquer à votre terminal où doit être appliqué ce que vous lui demandé, comme lorsque nous programmons un gps pour se déplacer. 
 Par défaut le terminal vous propose de travailler sur le répertoire dédié à vos informations utilisateurs, bien loin de l'endroit où vous avez collé votre framework. 
 
 La commande **cd** vous permet de naviguer au sein de votre disque dur pour accéder directement au répertoire avec lequel vous souhaitez travailler. Par exemple en tapant : 
