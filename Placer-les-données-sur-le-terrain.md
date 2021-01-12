@@ -24,7 +24,7 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
 
 view.addLayer(geometryLayer);"
 
-![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
+![](https://user-images.githubusercontent.com/58255930/104380456-513f7500-552b-11eb-8b28-06db37ae5007.jpeg)
 
 
 Si nous examinons ce code dans la console en utilisant `console.log(properties); `. Nous constatons alors dans les ‘properties’ que les données sont constituées de multiples buildings. 
