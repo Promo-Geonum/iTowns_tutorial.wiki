@@ -1,7 +1,7 @@
 ## Testons notre serveur.
 
 Après avoir installé NodeJs et iTowns, On peut maintenant tester notre serveur pour vérifier s’il fonctionne correctement.
-Pour cela, on va d’abord lancer ce dernier en exécutant cette ligne code `npm start` dans notre répertoire source comme on avait procédé pour l’installer.
+Pour cela, on va d’abord lancer ce dernier en exécutant cette ligne code `npm start` dans notre répertoire source exactement comme le procédé pour l’installation.
 Après avoir exécuté ce code? nous obtenons alors ce résultat .
 
 <div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/58255930/102371816-e0a24880-3fbe-11eb-99cb-fb9bf192c61e.PNG"</div>
