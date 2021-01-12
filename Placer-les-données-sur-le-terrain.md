@@ -68,6 +68,3 @@ Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vou
     return properties.z_min - properties.hauteur;
 }`
 
-Mais maintenant, nous ne pouvons plus voir complètement nos bâtiments. Que pouvons-nous faire à ce sujet ? Donnons-leur du volume!
-
-![](https://user-images.githubusercontent.com/58255930/104380637-9a8fc480-552b-11eb-8b58-5649ccd0d3ba.png)
