@@ -29,18 +29,3 @@ Le `<body></body>`contient l'ensemble des informations relatives au corps de la 
 `<script type="text/javascript">`
 
 Ces éléments du `<body></body>` doivent être conservés. Pour le reste du contenu, qui est un script Javascript, nous allons le reformuler, vous pouvez donc le supprimer. 
-
-### Création de notre application de visualisation de données 3D
-
-Une fois le code HTML aménagé, il est désormais temps de commencer la rédaction du code Javascript pour afficher nos données et configurer la data vizualisation, sous la dernière balise `<script>`. 
-
-* Définition de la visualisation du globe 
-
-Nous allons travailler à partir du globe présent dans l'exemple fournit par itowns 
-
-
-
-
-
-
-
