@@ -4,34 +4,26 @@ Pour réaliser le positionnement par rapport à la couche d'élévation, nous de
 
 
 
-         `  function setAltitude(properties) {
-                console.log(properties);
-                return -properties.hauteur;
-            }
+         `function setAltitude(properties) {
+    console.log(properties);
+}
 
-            function setExtrusion(properties) {
-                return properties.hauteur;
-            }
+var geometrySource = new itowns.WFSSource({
+    url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
+    typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
+    crs: 'EPSG:4326',
+});
 
-            function setColor(properties) {
-                return new itowns.THREE.Color(0xaaaaaa);
-            }
+var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
+    source: geometrySource,
+    update: itowns.FeatureProcessing.update,
+    convert: itowns.Feature2Mesh.convert({
+        altitude: setAltitude
+    }),
+    zoom: { min: 14 },
+});
 
-            var geometrySource = new itowns.WFSSource({
-                url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
-                typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
-                crs: 'EPSG:4326',
-            });
-
-            var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
-                source: geometrySource,
-                update: itowns.FeatureProcessing.update,
-                convert: itowns.Feature2Mesh.convert({
-                    altitude: setAltitude,
-                    extrude: setExtrusion,
-                    color: setColor
-                }),
-                zoom: { min: 14 },`
+view.addLayer(geometryLayer);`
 
 ![](https://user-images.githubusercontent.com/58255930/103769481-a60f5700-5024-11eb-991e-aeec4df8711f.jpeg)
 
