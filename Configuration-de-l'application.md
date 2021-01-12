@@ -1,10 +1,10 @@
 # Création de l'application 
 
-Maintenant que nous possèdons notre framework et notre serveur locale actif, que nous pouvons visualiser le globe terrestre en guise d'exemple, nous pouvons désormais débuter la création de notre application de visualisation de données 3D pour la ville de Lyon. 
+Maintenant que l'on possède notre framework et notre serveur locale actif, que on peut visualiser le globe terrestre en guise d'exemple, il est désormais possible de débuter la création de notre application de visualisation de données 3D pour la ville de Lyon. 
 
 ## Lancement de la phase de développement : le code !
 
-nous allons donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que nous allons réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
+On va donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que l'on va réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
 
 ### Création de la page web
 
