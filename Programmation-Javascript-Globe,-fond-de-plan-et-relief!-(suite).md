@@ -1,4 +1,4 @@
-## Représentation en 3D des bâtiments
+* ## Placer les données sur le terrain
 
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre `altitude` à la `convert` propriété afin d’obtenir cette convention. 
 '
@@ -42,10 +42,6 @@ prec_plani: 2.5
 z_max: 83.7
 z_min: 83.7`
 
-
-
-
-
 En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons le parametre `hauteur` dans propriété:
 
 
@@ -53,17 +49,13 @@ En lisant la documentation de la base de données que nous interrogeons ( sectio
     return properties.hauteur;
 }`
 
-
-
-
-
 Et maintenant les bâtiments sont visibles! Mais si vous regardez autour de vous en déplaçant la souris, vous verrez que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment.
 
 `function setAltitude(properties) {
     return properties.z_min - properties.hauteur;
 }`
 
-## Extruder les données
+* ## Extruder les données
 
 Maintenant, comme pour l’altitude, nous pouvons modifier le volume d’un bâtiment dans le but d’obtenir une observation correcte.
 Cette modification se fait à l'aide de la fonction ‘extrude’ du paramètre de la ‘convert’ de la ‘propriété’.
@@ -96,7 +88,7 @@ Nous pouvons donc utiliser la propriété hauteur pour régler la hauteur du bâ
 
 
 
-## Coloration des données
+* ## Coloration des données
 
 
 Nous n’avons toujours pas touché à la couleur des bâtiments, ces couleurs sont donc affectées de manière aléatoire. Pour résoudre ce problème, comme nous l'avons fait auparavant, nous pouvons ajouter un paramètre ‘color’ à la ‘convertpropriété’.
@@ -130,7 +122,8 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
 view.addLayer(geometryLayer);
 `
 
-Pour chaque building une nouvelle couleur est créée (en utilisant THREE.Color); tous les buildings sont maintenant représentés en gris.
+Pour chaque building, une nouvelle couleur est créée (en utilisant THREE.Color); tous les buildings sont maintenant représentés en gris.
+Dans l'image ci-dessous, nous avons une aperçue des résultats de toutes les fonctions qu'on a dû utiliser sur ce tutoriel.
 
 
 ![](https://user-images.githubusercontent.com/58255930/104380456-513f7500-552b-11eb-8b28-06db37ae5007.jpeg)
@@ -140,7 +133,7 @@ Pour chaque building une nouvelle couleur est créée (en utilisant THREE.Color)
 ## Résultat
 
 
-Nous sommes arrivés à la fin de cet exemple, nous savons comment afficher une couche de géométrie simple sur un globe, et changer certaines choses sur cette couche. Voici le code final: 
+Nous sommes arrivés à la fin de cet exemple, nous savons maintenant comment afficher une couche de géométrie simple sur un globe, et changer certaines caractéristiques sur cette couche. Voici le code final: 
 
 
 `<!DOCTYPE html>
