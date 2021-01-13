@@ -31,7 +31,7 @@ view.addLayer(geometryLayer);"
 Si nous examinons ce code dans la console en utilisant `console.log(properties); `. Nous constatons alors dans les ‘properties’ que les données sont constituées de multiples buildings. 
 Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment.
 
-Si on fait un zoom sur cette partie du code nous obtenons les informations ci-dessous, extraient dans la console.
+Si nous faisons un zoom sur cette partie du code, nous obtenons les informations ci-dessous, extraient dans la console.
 
 `geometry_name: "the_geom"
 hauteur: 9
@@ -57,7 +57,7 @@ En lisant la documentation de la base de données que nous interrogeons ( sectio
 
 
 
-Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment.
+Et maintenant les bâtiments sont visibles! Mais si vous regardez autour de vous en déplaçant la souris, vous verrez que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment.
 
 `function setAltitude(properties) {
     return properties.z_min - properties.hauteur;
@@ -65,7 +65,7 @@ Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vou
 
 ## Extruder les données
 
-Maintenant, comme l’altitude nous pouvons modifier le volume d’un bâtiment dans le but d’obtenir une observation correcte.
+Maintenant, comme pour l’altitude, nous pouvons modifier le volume d’un bâtiment dans le but d’obtenir une observation correcte.
 Cette modification se fait à l'aide de la fonction ‘extrude’ du paramètre de la ‘convert’ de la ‘propriété’.
 
 `function setExtrusion(properties) {
