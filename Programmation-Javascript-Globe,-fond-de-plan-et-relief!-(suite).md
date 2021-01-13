@@ -2,7 +2,7 @@
 
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre `altitude` à la `convert` propriété afin d’obtenir cette convention. 
 '
-function setAltitude(properties){
+`function setAltitude(properties){
     console.log(properties);
 }
 
@@ -19,7 +19,7 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
         altitude: setAltitude
     }),
     zoom: { min: 14 },
-})
+})`
 '
 
 view.addLayer(geometryLayer);"
