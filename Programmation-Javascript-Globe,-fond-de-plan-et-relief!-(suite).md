@@ -58,11 +58,11 @@ Cette modification se fait à l'aide de la fonction ‘extrude’ du paramètre 
 
 `function setExtrusion(properties) {
     return properties.hauteur;
-}
+}`
 
 Modifions ensuite le code du GeometryLayer pour lui ajouter cette extrusion.
 
-var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
+`var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
     update: itowns.FeatureProcessing.update,
     convert: itowns.Feature2Mesh.convert({
         altitude: setAltitude,
@@ -91,19 +91,19 @@ Nous n’avons toujours pas touché à la couleur des bâtiments, ces couleurs s
 
 `function setColor(properties) {
     return new itowns.THREE.Color(0xaaaaaa);
-}
+}`
 
 Voici le code avec ces nouveaux paramètres :
-function setColor(properties) {
+
+
+`function setColor(properties) {
     return new itowns.THREE.Color(0xaaaaaa);
 }
-
 var geometrySource = new itowns.WFSSource({
     url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
     typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
     crs: 'EPSG:4326',
 });
-
 var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
     source: geometrySource,
     update: itowns.FeatureProcessing.update,
@@ -114,9 +114,7 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
     }),
     zoom: { min: 14 },
 });
-
-view.addLayer(geometryLayer);
-`
+view.addLayer(geometryLayer);`
 
 Pour chaque building, une nouvelle couleur est créée (en utilisant THREE.Color); tous les buildings sont maintenant représentés en gris.
 Dans l'image ci-dessous, nous avons une aperçue des résultats de toutes les fonctions qu'on a dû utiliser sur ce tutoriel.
@@ -167,7 +165,6 @@ and open the template in the editor.
                 heading: 180
             };
             var view = new itowns.GlobeView(viewerDiv, placement);
-
             var colorSource = new itowns.WMTSSource({
                 url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wmts',
                 crs: 'EPSG:3857',
@@ -175,13 +172,10 @@ and open the template in the editor.
                 tileMatrixSet: 'PM',
                 format: 'image/jpeg'
             });
-
             var colorLayer = new itowns.ColorLayer('Ortho', {
                 source: colorSource,
             });
-
             view.addLayer(colorLayer);
-
             var elevationSource = new itowns.WMTSSource({
                 url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wmts',
                 crs: 'EPSG:4326',
@@ -215,31 +209,24 @@ and open the template in the editor.
                     }
                 }
             });
-
             var elevationLayer = new itowns.ElevationLayer('MNT_WORLD', {
                 source: elevationSource,
             });
-
             view.addLayer(elevationLayer);
-
             function setAltitude(properties) {
                 return -properties.hauteur;
             }
-
             function setExtrusion(properties) {
                 return properties.hauteur;
             }
-
             function setColor(properties) {
                 return new itowns.THREE.Color(0xaaaaaa);
             }
-
             var geometrySource = new itowns.WFSSource({
                 url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
                 typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
                 crs: 'EPSG:4326',
             });
-
             var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
                 source: geometrySource,
                 update: itowns.FeatureProcessing.update,
@@ -250,7 +237,6 @@ and open the template in the editor.
                 }),
                 zoom: { min: 14 },
             });
-
             view.addLayer(geometryLayer);
         </script>
     </body>
