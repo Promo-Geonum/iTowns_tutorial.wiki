@@ -4,7 +4,7 @@ Maintenant que nous possédons notre framework, notre serveur locale actif et qu
 
 ## Lancement de la phase de développement : le code !
 
-Nous allons donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que l'on va réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
+Nous allons donc configurer notre application sur le HTML source de l'exemple fournie : celui du globe terrestre que nous allons réutiliser. Pour rappel, ce document HTML se trouve à la racine du répertoire itowns-master, et se nomme [index.html](https://github.com/Promo-Geonum/iTowns_tutorial/blob/main/index.html). (version finale disponible sur le repo du Git-Hub)
 
 ### Création de la page web
 
