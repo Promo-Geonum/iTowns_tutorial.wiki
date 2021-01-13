@@ -1,7 +1,7 @@
 * ## Placer les données sur le terrain
 
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre `altitude` à la `convert` propriété afin d’obtenir cette convention. 
-
+`code1`
 `function setAltitude(properties){
     console.log(properties);
 }
