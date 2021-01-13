@@ -1,17 +1,15 @@
 * ## Placer les données sur le terrain
 
 Pour réaliser le positionnement par rapport à la couche d'élévation, nous allons devoir ajouter un paramètre `altitude` à la `convert` propriété afin d’obtenir cette convention. 
-`code1`
+
 `function setAltitude(properties){
     console.log(properties);
 }
-
 var geometrySource = new itowns.WFSSource({
     url: 'http://wxs.ign.fr/3ht7xcw6f7nciopo16etuqp2/geoportail/wfs?',
     typeName: 'BDTOPO_BDD_WLD_WGS84G:bati_indifferencie',
     crs: 'EPSG:4326',
 });
-
 var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group(), {
     source: geometrySource,
     update: itowns.FeatureProcessing.update,
