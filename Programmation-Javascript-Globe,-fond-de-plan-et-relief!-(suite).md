@@ -24,15 +24,12 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
 
 view.addLayer(geometryLayer);"
 
-![](https://user-images.githubusercontent.com/58255930/104380456-513f7500-552b-11eb-8b28-06db37ae5007.jpeg)
+
+
 
 
 Si nous examinons ce code dans la console en utilisant `console.log(properties); `. Nous constatons alors dans les ‘properties’ que les données sont constituées de multiples buildings. 
-Voici un exemple extrait de la console : s. Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment. 
-
-
-![](https://user-images.githubusercontent.com/58255930/104380528-6ddbad00-552b-11eb-9305-d7f40bb3c761.png)
-
+Nos données étant constituées de plusieurs bâtiments, nous obtenons une sortie pour chaque bâtiment.
 
 Si on fait un zoom sur cette partie du code nous obtenons les informations ci-dessous, extraient dans la console.
 
@@ -49,7 +46,7 @@ z_min: 83.7`
 
 
 
-En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons la `hauteur` propriété:
+En lisant la documentation de la base de données que nous interrogeons ( section 9.1, page 84 , en français), nous avons une explication sur chaque propriété. Pour nous aider à placer correctement les données, utilisons le parametre `hauteur` dans propriété:
 
 
 `function setAltitude(properties) {
@@ -60,9 +57,7 @@ En lisant la documentation de la base de données que nous interrogeons ( sectio
 
 
 
-Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment:
-
-
+Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vous en déplaçant la souris, nous verrons que les bâtiments sont trop hauts. Cela est dû au fait que le `hauteur` ne correspond pas exactement à l'altitude du bâtiment. Pour résoudre ce problème, abaissons l'altitude avec la hauteur du bâtiment.
 
 `function setAltitude(properties) {
     return properties.z_min - properties.hauteur;
@@ -71,7 +66,8 @@ Et maintenant les bâtiments sont visibles! Mais si nous regardons autour de vou
 ## Extruder les données
 
 Maintenant, comme l’altitude nous pouvons modifier le volume d’un bâtiment dans le but d’obtenir une observation correcte.
-Cette modification se fait à l'aide de la fonction ‘extrude’ du paramètre de la ‘conver’ de la ‘propriété’.
+Cette modification se fait à l'aide de la fonction ‘extrude’ du paramètre de la ‘convert’ de la ‘propriété’.
+
 `function setExtrusion(properties) {
     return properties.hauteur;
 }
