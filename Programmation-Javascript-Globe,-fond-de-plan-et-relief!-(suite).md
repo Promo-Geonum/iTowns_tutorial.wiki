@@ -90,8 +90,8 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
 });
 view.addLayer(geometryLayer);`
 
-Le paramètre de la méthode ‘setExtrusion fonvctionne’ de la manière que celui de ‘setAltitude’.
-On peut de la même manière utiliser la propriété hauteur pour régler la hauteur du bâtiment. Se déplacer avec cela donne une belle vue sur nos bâtiments.
+Le paramètre de la méthode ‘setExtrusion’ fonctionne de la même manière que celui de ‘setAltitude’.
+Nous pouvons donc utiliser la propriété hauteur pour régler la hauteur du bâtiment. Se déplacer avec cela donne une belle vue sur nos bâtiments.
 
 
 
@@ -99,7 +99,7 @@ On peut de la même manière utiliser la propriété hauteur pour régler la hau
 ## Coloration des données
 
 
-Nous n’avons toujours pas toucher à la couleur des bâtiments, ses couleurs sont donc affectées de façon aléatoire. Pour résoudre ce problème, comme nous l'avons fait auparavant, nous pouvons ajouter un paramètre ‘color’ à la ‘convertpropriété’.
+Nous n’avons toujours pas touché à la couleur des bâtiments, ces couleurs sont donc affectées de manière aléatoire. Pour résoudre ce problème, comme nous l'avons fait auparavant, nous pouvons ajouter un paramètre ‘color’ à la ‘convertpropriété’.
 
 `function setColor(properties) {
     return new itowns.THREE.Color(0xaaaaaa);
