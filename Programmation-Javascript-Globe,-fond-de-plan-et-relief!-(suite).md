@@ -93,7 +93,6 @@ view.addLayer(geometryLayer);`
 Le paramètre de la méthode ‘setExtrusion fonvctionne’ de la manière que celui de ‘setAltitude’.
 On peut de la même manière utiliser la propriété hauteur pour régler la hauteur du bâtiment. Se déplacer avec cela donne une belle vue sur nos bâtiments.
 
-image
 
 
 
@@ -134,7 +133,7 @@ view.addLayer(geometryLayer);
 Pour chaque building une nouvelle couleur est créée (en utilisant THREE.Color); tous les buildings sont maintenant représentés en gris.
 
 
-image
+![](https://user-images.githubusercontent.com/58255930/104380456-513f7500-552b-11eb-8b28-06db37ae5007.jpeg)
 
 
 
