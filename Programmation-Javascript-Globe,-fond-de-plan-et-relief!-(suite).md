@@ -20,7 +20,7 @@ var geometryLayer = new itowns.GeometryLayer('Buildings', new itowns.THREE.Group
     }),
     zoom: { min: 14 },
 })
-view.addLayer(geometryLayer);"`
+view.addLayer(geometryLayer);`
 
 
 
