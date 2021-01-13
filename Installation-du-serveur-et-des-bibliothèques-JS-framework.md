@@ -20,7 +20,7 @@ Pour afficher notre représentation en 3D, nous avons besoin d'un serveur pour a
 Or, les serveurs sur internet sont majoritairement payant, et oui, il faut payer l'hébergement de son application... 
 Une alternative est donc de créer un serveur sur son propre ordinateur. Il sera privé, donc seul votre PC pourra visualiser l'application, mais au moins l'application fonctionnera et pourra être visualisée.
  
-Pour transformer notre ordi en petit serveur on utilise [NodeJS](https://nodejs.org/en/download/), et il faut donc que vous l'installiez.
+Pour transformer notre ordi en petit serveur nous utilisons [NodeJS](https://nodejs.org/en/download/), et il faut donc que vous l'installiez.
 
 ### Framework d'iTowns 
 
@@ -34,7 +34,7 @@ Mais nous vous conseillons de copier ce fichier dans un répertoire proche de la
 
 ### installation du framework 
 
-L'installation de iTowns va se dérouler dans le terminal de commande de votre OS. On utilise windows, mais il suffira d'adapter les commandes pour Linux ou Mac si vous utilisez un de ces systèmes d'exploitation. 
+L'installation de iTowns va se dérouler dans le terminal de commandes de votre OS. On utilise windows, mais il suffira d'adapter les commandes pour Linux ou Mac si vous utilisez un de ces systèmes d'exploitation. 
 
 Nous commençons donc par lancer le terminal de commande de windows :
 1. soit dans la **barre de recherche** 
